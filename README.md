@@ -1,10 +1,9 @@
 # FactCheck AI — Truth Layer
 
-A Streamlit web app that automatically fact-checks PDF documents by extracting claims and verifying them against live web data using Claude AI.
+A Streamlit web app that automatically fact-checks PDF documents by extracting claims and verifying them against live web data.
 
 ## Features
 - **Extract** — Identifies stats, dates, financial figures, and technical claims from any PDF
-- **Verify** — Uses Claude's web search to cross-reference claims against live data
 - **Report** — Flags each claim as:
   - **Verified** — matches current data
   - **Inaccurate** — outdated or wrong numbers
@@ -13,8 +12,6 @@ A Streamlit web app that automatically fact-checks PDF documents by extracting c
 
 ## Tech Stack
 - **Frontend**: Streamlit
-- **AI**: Anthropic Claude (claude-opus-4-5) with web_search tool
-- **PDF parsing**: Claude's native document understanding
 
 
 ## Testing with a "Trap Document"
@@ -28,8 +25,8 @@ The app will flag these as **Inaccurate** or **False** and provide the correct f
 
 ## How It Works
 
-1. **Extract Phase**: Claude reads the PDF and identifies all verifiable factual claims using structured JSON output
-2. **Verify Phase**: For each claim, Claude uses its `web_search` tool to find current authoritative data
+1. **Extract Phase**: model reads the PDF and identifies all verifiable factual claims using structured JSON output
+2. **Verify Phase**: For each claim, model uses its `web_search` tool to find current authoritative data
 3. **Report Phase**: Each claim is categorized with a verdict, confidence level, explanation, and source links
 
 
