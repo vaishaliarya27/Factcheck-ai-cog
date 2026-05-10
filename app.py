@@ -1,3 +1,5 @@
+import subprocess
+subprocess.run(["pip", "install", "anthropic"], capture_output=True)
 import streamlit as st
 import anthropic
 import json
