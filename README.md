@@ -2,9 +2,6 @@
 
 A Streamlit web app that automatically fact-checks PDF documents by extracting claims and verifying them against live web data using Claude AI.
 
-## Live Demo
-> Deploy to Streamlit Cloud (see deployment steps below)
-
 ## Features
 - **Extract** — Identifies stats, dates, financial figures, and technical claims from any PDF
 - **Verify** — Uses Claude's web search to cross-reference claims against live data
@@ -19,39 +16,6 @@ A Streamlit web app that automatically fact-checks PDF documents by extracting c
 - **AI**: Anthropic Claude (claude-opus-4-5) with web_search tool
 - **PDF parsing**: Claude's native document understanding
 
-## Setup & Run Locally
-
-```bash
-# 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/factcheck-ai.git
-cd factcheck-ai
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Run the app
-streamlit run app.py
-```
-
-Then open http://localhost:8501, enter your Anthropic API key in the sidebar, and upload a PDF.
-
-## Deploy to Streamlit Cloud (Free)
-
-1. Push this repo to GitHub
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Click **New app** → select your repo → set main file to `app.py`
-4. Click **Deploy** — your app will be live in ~2 minutes
-
-> **Note**: Users enter their own Anthropic API key in the sidebar — no secrets needed in deployment settings.
-
-## File Structure
-
-```
-factcheck-ai/
-├── app.py              # Main Streamlit app
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
-```
 
 ## Testing with a "Trap Document"
 
